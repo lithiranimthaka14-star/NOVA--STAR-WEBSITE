@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech — Next-Gen Tech Gadget Store</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-pill">
+            <span class="pulse-dot"></span>
+            <span>NEW SEASON DROP • OFFICIAL NOVACARE WARRANTY</span>
+          </div>
+          <h1 class="hero-title">
+            Gear Built For <span class="gradient-text">Future Creators</span>
+          </h1>
+          <p class="hero-desc">
+            Discover flagship ANC headphones, Grade-5 titanium smartwatches, CNC mechanical keyboards, and 4K cinema drones. Curated, authentic, and ready for express islandwide delivery.
+          </p>
+          <div class="hero-cta">
+            <a href="shop.html" class="btn btn-primary">Shop All Gadgets →</a>
+            <a href="product.html?id=studio-desk-bundle" class="btn btn-secondary">View Creator Bundle</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">100%</div>
+              <div class="stat-label">Authentic Tech</div>
+            </div>
+            <div>
+              <div class="stat-value">24 Hr</div>
+              <div class="stat-label">Colombo Express</div>
+            </div>
+            <div>
+              <div class="stat-value">2 Yr</div>
+              <div class="stat-label">NovaCare Warranty</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-banner.jpg" alt="NovaTech Creator Desk Setup with Headphones, Smartwatch, and Keyboard">
+            <div class="hero-floating-card">
+              <div>
+                <div class="mono" style="font-size:0.72rem; color:var(--accent-cyan);">FEATURED BUNDLE</div>
+                <div style="font-family:var(--font-display); font-weight:600;">Nova Ultimate Creator Desk Bundle</div>
+              </div>
+              <a href="product.html?id=studio-desk-bundle" class="btn btn-primary btn-sm">Inspect →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Browse By Gear</span>
+            <h2 class="section-title">Shop By Category</h2>
+          </div>
+          <a href="shop.html" class="btn btn-secondary btn-sm">Full Catalog →</a>
+        </div>
+        <div class="category-grid" id="home-categories"></div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Top Picks</span>
+            <h2 class="section-title">Trending Tech Drops</h2>
+            <p class="section-subtitle">Handpicked hardware engineered for crisp sound, zero latency, and rugged durability.</p>
+          </div>
+          <a href="shop.html" class="btn btn-secondary">See All 8 Gadgets →</a>
+        </div>
+        <div class="products-grid" id="featured-products"></div>
+      </div>
+    </section>
+
+    <!-- Deal of the Week Spotlight -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="deal-banner">
+          <div>
+            <span class="section-eyebrow">Limited Drop • Save 20%</span>
+            <h2 class="section-title" style="margin-bottom:12px;">SkyHawk Air 4K Cinema Drone</h2>
+            <p style="color:var(--text-secondary);">
+              Sub-249g foldable carbon-fiber airframe with 4K/60fps HDR 10-bit capture, 3-axis gimbal, and 38 minutes of flight endurance. Use code <span class="mono" style="color:var(--accent-cyan);">NOVA10</span> for an extra 10% off.
+            </p>
+            <div class="countdown-row">
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-hours">14</span>
+                <span class="countdown-label">Hours</span>
+              </div>
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-mins">38</span>
+                <span class="countdown-label">Mins</span>
+              </div>
+              <div class="countdown-box">
+                <span class="countdown-num" id="cd-secs">45</span>
+                <span class="countdown-label">Secs</span>
+              </div>
+            </div>
+            <div style="display:flex; gap:12px; flex-wrap:wrap;">
+              <a href="product.html?id=skyhawk-4k-drone" class="btn btn-primary">Grab The Deal →</a>
+              <button class="btn btn-secondary" onclick="NovaApp.addToCart('skyhawk-4k-drone')">Quick Add to Cart</button>
+            </div>
+          </div>
+          <div class="deal-visual">
+            <img src="assets/images/drone.jpg" alt="SkyHawk Air 4K Cinema Drone">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why NovaTech -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">The NovaTech Standard</span>
+            <h2 class="section-title">Why Tech Lovers Choose Us</h2>
+          </div>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3>Official 2-Year Warranty</h3>
+            <p>Every gadget includes verified serial registration and 1-to-1 hardware replacement support.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Same-Day Express</h3>
+            <p>Order before 3 PM for same-day courier in Colombo and 24–48h insured islandwide delivery.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Cash, Card & Installments</h3>
+            <p>Pay via Cash on Delivery, Visa/Mastercard, or 0% installment plans at checkout.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎧</div>
+            <h3>Hands-On Showroom</h3>
+            <p>Test mechanical switches, ANC headphones, and drones live at our Colombo 03 Experience Hub.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

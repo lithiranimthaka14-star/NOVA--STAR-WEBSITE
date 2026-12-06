@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Tech Gadgets — NovaTech</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Catalog</span>
+        <h1 class="section-title">Explore All <span class="gradient-text">Tech Gadgets</span></h1>
+        <p class="section-subtitle">Filter by category, search specs, and compare the latest audio, wearables, peripherals, and drones.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="shop-controls">
+          <div class="filter-tabs" id="shop-filter-tabs"></div>
+
+          <div class="shop-search-sort">
+            <input type="text" id="shop-search" class="input-control" placeholder="Search gadgets...">
+            <select id="shop-sort" class="select-control" aria-label="Sort products">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Top Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <p id="shop-result-count" style="color:var(--text-secondary); font-size:0.88rem; margin-bottom:20px;"></p>
+        <div class="products-grid" id="shop-products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

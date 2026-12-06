@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Showroom — NovaTech</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h1 class="section-title">Showroom & <span class="gradient-text">Support</span></h1>
+        <p class="section-subtitle">Got questions about stock, bulk corporate orders, or warranty claims? Reach our team anytime.</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container product-detail-grid">
+        <div class="glass-panel">
+          <h3 style="margin-bottom:18px;">Send Us a Message</h3>
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="c-name">Your Name</label>
+              <input type="text" id="c-name" class="input-control" placeholder="Dilshan Silva" required>
+            </div>
+            <div class="form-group">
+              <label for="c-email">Email or Phone</label>
+              <input type="text" id="c-email" class="input-control" placeholder="dilshan@example.com / +94 77..." required>
+            </div>
+            <div class="form-group">
+              <label for="c-topic">Topic</label>
+              <select id="c-topic" class="select-control">
+                <option>Product Inquiry / Stock Check</option>
+                <option>Order Tracking</option>
+                <option>Warranty & Technical Support</option>
+                <option>Bulk / Corporate Setup Order</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="c-msg">Message</label>
+              <textarea id="c-msg" rows="4" class="input-control" placeholder="Tell us which gadget you're looking for..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Send Message →</button>
+          </form>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:20px;">
+          <div class="glass-panel">
+            <span class="section-eyebrow">Visit Us</span>
+            <h3 style="margin-bottom:10px;">NovaTech Experience Hub</h3>
+            <p style="color:var(--text-secondary); margin-bottom:14px;">Level 02, Tech Arcade, Galle Road, Colombo 03</p>
+            <div style="display:flex; flex-direction:column; gap:8px; font-size:0.92rem;">
+              <div>📞 <strong>Hotline / WhatsApp:</strong> +94 11 234 5678</div>
+              <div>📧 <strong>Email:</strong> support@novatech.lk</div>
+              <div>🕒 <strong>Hours:</strong> Mon–Sun, 10:00 AM – 8:30 PM</div>
+            </div>
+          </div>
+
+          <div class="glass-panel" id="faq">
+            <h3 style="margin-bottom:8px;">Frequently Asked Questions</h3>
+            <div class="faq-item open">
+              <button class="faq-question">How fast is delivery? <span>+</span></button>
+              <div class="faq-answer">Same-day courier within Colombo & suburbs for orders placed before 3 PM. Islandwide express courier takes 24–48 hours.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Do products come with warranty? <span>+</span></button>
+              <div class="faq-answer">Yes! All gadgets include 1 to 2 years of official NovaCare hardware warranty with 1-to-1 replacement on verified factory defects.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Can I pay Cash on Delivery? <span>+</span></button>
+              <div class="faq-answer">Yes, Cash on Delivery (COD) is available islandwide along with Visa/Mastercard and 0% installment options.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
